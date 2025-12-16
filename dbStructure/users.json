@@ -1,0 +1,98 @@
+{
+  "2L7YC8DsmHdQAtvoMKiNl9bEopR2": {
+    "friendships": [
+      {
+        "status": "accepted",
+        "uid": "uid"
+      },
+      {
+        "status": "requested",
+        "uid": "2L7YC8DsmHdQAtvoMKiNl9bEopR2"
+      }
+    ],
+    "highScore": 0,
+    "teamID": -1,
+    "unlockedChars": [
+      "cole",
+      "eliud",
+      "grant",
+      "jakob",
+      "mo"
+    ],
+    "username": "Kaiden"
+  },
+  "PZnwO0Nks0TDPhto5eMTUZMMjkn1": {
+    "friendships": [
+      {
+        "status": "accepted",
+        "uid": "uid"
+      },
+      {
+        "status": "requested",
+        "uid": "2L7YC8DsmHdQAtvoMKiNl9bEopR2"
+      },
+      {
+        "status": "accepted",
+        "uid": "PZnwO0Nks0TDPhto5eMTUZMMjkn1"
+      }
+    ],
+    "highScore": 500,
+    "teamID": -1,
+    "unlockedChars": [
+      "cole",
+      "eliud",
+      "grant",
+      "jakob",
+      "mo"
+    ],
+    "username": "Wayde"
+  },
+  "VsjHS2gYswfzhqqozgKlTQvebsT2": {
+    "char": {
+      "id": 6
+    },
+    "highScore": 0,
+    "teamID": 0,
+    "unlockedChars": [
+      "cole",
+      "eliud",
+      "grant",
+      "jakob",
+      "mo",
+      "rando"
+    ],
+    "unlockedLevels": [
+      "track",
+      "forest",
+      "mountain",
+      "desert",
+      "road",
+      "space"
+    ],
+    "username": "Asher"
+  },
+  "uid": {
+    "highScore": 0,
+    "teamID": 0,
+    "unlockedChars": [
+      "cole",
+      "eliud",
+      "grant",
+      "jakob",
+      "mo"
+    ],
+    "username": "Universal ID man"
+  },
+  "vam0IT8jJCeaPnm6hRWMYqhSAGa2": {
+    "highScore": 0,
+    "teamID": -1,
+    "unlockedChars": [
+      "cole",
+      "eliud",
+      "grant",
+      "jakob",
+      "mo"
+    ],
+    "username": "Martin"
+  }
+}
